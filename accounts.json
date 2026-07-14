@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "user_name": "Humaun",
+        "balance": 1000
+    },
+    {
+        "id": 2,
+        "user_name": "Kabir",
+        "balance": 5000
+    }
+]
